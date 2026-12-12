@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Echo Arcade</title>
+<meta name="description" content="Four cute offline games for one device: Echodoku, Lava Pinoy Feast, Sipa Rally and Lechon Rush."><meta name="theme-color" content="#ffd9ec"><meta property="og:title" content="Echo Arcade"><meta property="og:description" content="Four cute offline games for one device: Echodoku, Lava Pinoy Feast, Sipa Rally and Lechon Rush."><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕹️%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#3b1d4a}
+body{margin:0;min-height:100vh;min-height:100dvh;font-family:ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:radial-gradient(900px 560px at 10% -5%,#ffcfe6,transparent 60%),radial-gradient(800px 600px at 100% 10%,#c9e2ff,transparent 60%),radial-gradient(900px 600px at 50% 110%,#fff0b8,transparent 60%),#fff5fb;background-attachment:fixed;padding:max(26px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;overflow-x:hidden}
+.hero{text-align:center;margin-bottom:26px}
+.badge{display:inline-block;font-size:12px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;background:#fff;border-radius:999px;padding:6px 14px;box-shadow:0 3px 0 #ecc3dc;margin-bottom:14px}
+h1{margin:0;font-size:clamp(40px,10vw,84px);line-height:1;font-weight:900;letter-spacing:-2px;filter:drop-shadow(0 4px 0 #fff)}
+h1 span{background:linear-gradient(90deg,#ff5fa2,#b06bff 50%,#3fa7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 i{display:inline-block;font-style:normal;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-8deg)}}
+p.sub{margin:14px auto 0;font-weight:700;font-size:clamp(15px,2.6vw,19px);opacity:.78;max-width:520px;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:22px;width:min(1160px,100%)}
+a.g{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 0 0 4px #ffffffc0,0 9px 0 var(--c),0 24px 40px #6b3a8a26;transition:transform .2s cubic-bezier(.2,1.3,.4,1),box-shadow .2s;animation:rise .6s cubic-bezier(.2,1.2,.4,1) both;animation-delay:var(--d)}
+@keyframes rise{from{transform:translateY(28px);opacity:0}}
+a.g:nth-child(odd){--r:-.8deg}a.g:nth-child(even){--r:.8deg}
+a.g:hover{transform:translateY(-8px) rotate(var(--r));box-shadow:0 0 0 4px #fff,0 13px 0 var(--c),0 32px 50px #6b3a8a33}
+a.g:active{transform:translateY(0)}
+a.g:focus-visible{outline:4px solid #ff9f00;outline-offset:4px}
+.pan{position:relative;height:128px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--c2),var(--c));overflow:hidden}
+.pan::before{content:"";position:absolute;inset:0;background:radial-gradient(#ffffff55 2.2px,transparent 2.4px) 0 0/20px 20px;opacity:.7}
+.pan::after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#ffffff2e;right:-50px;top:-70px}
+.em{position:relative;z-index:1;font-size:64px;line-height:1;filter:drop-shadow(0 6px 0 #0002);animation:bob 3s ease-in-out infinite;animation-delay:var(--d)}
+.bd{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+h2{margin:0 0 8px;font-size:24px;font-weight:900;letter-spacing:-.4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;font-weight:900;letter-spacing:.3px;background:color-mix(in srgb,var(--c) 14%,#fff);color:color-mix(in srgb,var(--c) 70%,#000);border-radius:999px;padding:4px 11px}
+p{margin:12px 0 0;font-size:14.5px;line-height:1.5;opacity:.88}
+.play{margin-top:auto;padding-top:16px;display:flex;align-items:center;justify-content:space-between;font-weight:900;color:var(--c)}
+.play b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(var(--c2),var(--c));color:#fff;font-size:14px;box-shadow:0 3px 0 color-mix(in srgb,var(--c) 70%,#000);transition:transform .2s}
+a.g:hover .play b{transform:scale(1.15) rotate(-8deg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:30px}
+.chips span{background:#ffffffd0;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;box-shadow:0 3px 0 #ecc3dc}
+footer{margin-top:18px;font-size:13px;font-weight:700;opacity:.6;text-align:center}
+.f{position:fixed;z-index:-1;font-size:30px;opacity:.4;animation:fl 12s linear infinite;pointer-events:none}
+@keyframes fl{from{transform:translateY(110vh)}to{transform:translateY(-20vh) rotate(40deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.f{display:none}}
+</style></head><body>
+<span class="f" style="left:6%;animation-delay:0s" aria-hidden="true">🐱</span><span class="f" style="left:28%;animation-delay:3s" aria-hidden="true">🍜</span><span class="f" style="left:55%;animation-delay:1s" aria-hidden="true">🐖</span><span class="f" style="left:78%;animation-delay:5s" aria-hidden="true">🪶</span><span class="f" style="left:92%;animation-delay:2s" aria-hidden="true">🔥</span>
+<header class="hero"><div class="badge">Free · Offline · 1-4 players</div><h1>Echo <span>Arcade</span> <i>🕹️</i></h1><p class="sub">Four cute games for one device. No sign-up, no ads, just play.</p></header>
+<main class="grid"><a class="g" style="--c:#ff5fa2;--c2:#ff9ccb;--d:0.0s" href="echodoku.html"><div class="pan"><span class="em">🐱🧩</span></div><div class="bd"><h2>Echodoku</h2><div class="tags"><span class="tag">1P</span><span class="tag">2P Duel</span><span class="tag">Logic</span></div><p>One cat per row, column and color zone, and no two cats may touch. Dress the cats up with your friends' faces or scan your own.</p><div class="play"><span>Play now</span><b>▶</b></div></div></a><a class="g" style="--c:#ff6a2b;--c2:#ffb04a;--d:0.35s" href="floor-is-lava.html"><div class="pan"><span class="em">🔥🍖</span></div><div class="bd"><h2>Lava Pinoy Feast</h2><div class="tags"><span class="tag">1-4P</span><span class="tag">Bots</span><span class="tag">Memory</span></div><p>Memorize the Filipino dishes, then dash to the one that is called before every other tile melts.</p><div class="play"><span>Play now</span><b>▶</b></div></div></a><a class="g" style="--c:#1fa458;--c2:#5fdc8d;--d:0.7s" href="sipa-rally.html"><div class="pan"><span class="em">🪶🩴</span></div><div class="bd"><h2>Sipa Rally</h2><div class="tags"><span class="tag">1-2P</span><span class="tag">Arcade</span></div><p>Pong with a flying sipa. Sharp angles, faster rallies, first to 7 wins.</p><div class="play"><span>Play now</span><b>▶</b></div></div></a><a class="g" style="--c:#e8452c;--c2:#ff8a5c;--d:1.0499999999999998s" href="lechon-rush.html"><div class="pan"><span class="em">🐖🚌</span></div><div class="bd"><h2>Lechon Rush</h2><div class="tags"><span class="tag">1-4P</span><span class="tag">Bots</span><span class="tag">Chaos</span></div><p>Grab the golden lechon, steal it back, and dodge the jeepneys. Longest hold wins.</p><div class="play"><span>Play now</span><b>▶</b></div></div></a></main>
+<div class="chips"><span>⌨️ Keyboard</span><span>👆 Touch</span><span>🎮 Gamepad</span><span>📴 Works offline</span></div>
+<footer>Made with 🐾 · Best on a laptop for 2-4 players</footer>
+</body></html>
